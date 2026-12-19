@@ -60,7 +60,7 @@ These are findings on simulated data. In a real engagement each would be checked
 
 ## The dashboard
 
-Three Power BI pages (star schema, DAX measures, a stage funnel on a disconnected stage table, an expected-bookings measure using historical win rates, SVG status pills). The full build guide, with every measure, visual position and the values each measure must show, is in [`docs/POWER_BI_BUILD_GUIDE.md`](docs/POWER_BI_BUILD_GUIDE.md). The design mockups are in [`docs/mockups/`](docs/mockups/).
+Three Power BI pages (star schema, DAX measures, a stage funnel on a disconnected stage table, an expected-bookings measure using historical win rates, SVG status pills). 
 
 **1. Overview**: bookings, attainment, win rate (with stale deals), bookings vs quota by quarter, attainment by rep, management attention list.
 ![Overview](docs/mockups/page1_overview.png)
