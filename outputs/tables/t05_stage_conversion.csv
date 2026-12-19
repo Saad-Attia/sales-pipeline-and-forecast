@@ -1,0 +1,11 @@
+created_year,from_stage,to_stage,reached,advanced,conversion
+2024,Prospecting,Discovery,1522,1091,0.7168
+2024,Discovery,Demo,1091,719,0.659
+2024,Demo,Proposal,719,428,0.5953
+2024,Proposal,Negotiation,428,310,0.7243
+2024,Negotiation,Closed Won,310,215,0.6935
+2025,Prospecting,Discovery,1568,1054,0.6722
+2025,Discovery,Demo,1054,655,0.6214
+2025,Demo,Proposal,655,355,0.542
+2025,Proposal,Negotiation,355,262,0.738
+2025,Negotiation,Closed Won,262,218,0.8321

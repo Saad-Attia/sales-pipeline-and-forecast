@@ -1,0 +1,13 @@
+step,issue,source_file,rows_affected,action,impact
+1,Opportunity report exported with UK dates (DD/MM/YYYY),sf_opportunities.csv,4249,Parsed with an explicit day-first format,Guessing would swap day and month for every date with day <= 12
+2,Admin test opportunities ('TEST - do not use'),sf_opportunities.csv,25,Removed,25 fake Closed Won deals at $1
+3,"Old stage labels from before the July 2024 picklist change ('Won', 'Closed-Won', 'Lost')",sf_opportunities.csv,1336,Mapped to 'Closed Won' / 'Closed Lost',Win rates in H1 2024 would otherwise be missing those deals
+4,Discount typed as a whole number on the old field (15 instead of 0.15),sf_opportunities.csv,308,Divided by 100 where the value is above 1,Those deals would show 15x the real discount
+5,Opportunity history rows exported twice,sf_opportunity_history.csv,329,Removed exact duplicates,Stage counts and days in stage would be inflated
+6,Closed Won deals with a blank close date (integration bug),sf_opportunities.csv,9,Filled with the date the deal was moved to Closed Won in the history,Their bookings would fall out of every quarter
+7,EMEA deals booked in EUR,sf_opportunities.csv,755,"Converted to USD at the yearly finance rate of the close year (currency_rates.csv: 1.08 in 2024, 1.10 in 2025)",Mixing currencies would understate EMEA bookings by about 9%
+8,Early-stage open deals with no amount entered,sf_opportunities.csv,163,"Kept as blank; counted in deal counts, excluded from pipeline value (no amount was guessed)",All are in Prospecting or Discovery
+9,"Duplicate account records (same company typed differently: case, 'Inc.' vs ', Inc', extra spaces)",sf_accounts.csv,80,"Matched on a cleaned name + region, kept the oldest record, re-pointed 85 opportunities",Account counts and expansion analysis would double-count these companies
+10,Stale open deals: still open but the close date has already passed,sf_opportunities.csv,128,Flagged is_stale = 1 and excluded from pipeline coverage (not deleted),"$2,976,191 of pipeline that nobody is working"
+11,"Quota sheet writes quarters three ways ('Q1-2024', '2024 Q2', '2024-Q3') and names reps instead of ids",finance_quotas.csv,103,Parsed every label to a quarter; matched rep names to Salesforce user ids,All 103 rows matched
+12,Opportunity reconciliation,sf_opportunities.csv,4224,"4,249 raw - 25 test = 4,224 clean opportunities; 544 won, 3329 lost, 351 open; won bookings $12,722,713.48",Balances exactly

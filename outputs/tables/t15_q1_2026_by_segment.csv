@@ -1,0 +1,4 @@
+segment,pipeline_usd,expected_usd,quota_usd,coverage,expected_vs_quota
+SMB,998362.68,369144.407,500000.0,1.9967,0.7383
+Mid-Market,1663288.36,482506.0441,534000.0,3.1148,0.9036
+Enterprise,2147406.49,955467.9123,985000.0,2.1801,0.97

@@ -1,0 +1,13 @@
+Id,Name,Title,Segment__c,Region__c,IsActive,HireDate
+0055g000006MQ3JWZn,Maya Collins,Account Executive,SMB,North America,True,2022-03-01
+0055g00000dsr24aEY,Daniel Okafor,Account Executive,SMB,North America,True,2022-09-01
+0055g00000iXhDYsvr,Priya Raman,Account Executive,SMB,North America,True,2023-01-15
+0055g00000Sp9BDFKI,Lukas Weber,Account Executive,SMB,EMEA,True,2022-06-01
+0055g00000F9YXRMv9,Sofia Marin,Account Executive,SMB,EMEA,True,2023-05-01
+0055g00000Cn0j1Lhc,James Porter,Account Executive,Mid-Market,North America,True,2021-11-01
+0055g00000BciF8CY4,Hannah Brooks,Account Executive,Mid-Market,North America,True,2022-02-01
+0055g00000ZNBFqExp,Omar Haddad,Account Executive,Mid-Market,EMEA,True,2022-08-01
+0055g000009agl8Q2m,Clara Jensen,Account Executive,Mid-Market,EMEA,True,2025-04-01
+0055g00000SwEaMZPj,Ethan Walsh,Account Executive,Enterprise,North America,True,2020-06-01
+0055g00000Hq72lF60,Grace Liu,Account Executive,Enterprise,North America,True,2021-04-01
+0055g00000RNcTDfpH,Marco Rossi,Account Executive,Enterprise,EMEA,True,2021-09-01

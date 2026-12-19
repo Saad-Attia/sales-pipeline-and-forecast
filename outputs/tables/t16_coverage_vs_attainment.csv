@@ -1,0 +1,4 @@
+band,rep_quarters,avg_attainment,hit_quota
+under 2x,16,0.6608,0.1875
+2x-3x,20,0.9185,0.5
+3x+,54,1.117,0.5

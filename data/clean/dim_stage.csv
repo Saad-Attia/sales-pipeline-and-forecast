@@ -1,0 +1,8 @@
+stage,stage_order,probability,forecast_category
+Prospecting,1,0.1,Pipeline
+Discovery,2,0.2,Pipeline
+Demo,3,0.4,Pipeline
+Proposal,4,0.6,Best Case
+Negotiation,5,0.8,Commit
+Closed Won,6,1.0,Closed
+Closed Lost,7,0.0,Omitted

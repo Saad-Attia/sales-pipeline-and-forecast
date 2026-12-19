@@ -1,0 +1,2 @@
+quota_usd,pipeline_usd,crm_weighted_usd,expected_usd,deals,deals_no_amount,slipped_twice_usd,stale_deals,stale_usd,open_usd_incl_stale,coverage,crm_weighted_coverage,expected_vs_quota,gap_usd
+2019000.0,4809057.53,1938377.19,1807118.3635,196,28,392792.02,128,2976190.86,8736941.61,2.3819,0.9601,0.8951,211881.6365

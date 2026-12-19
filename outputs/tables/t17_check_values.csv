@@ -1,0 +1,64 @@
+page,measure,value,shown
+Overview (Year 2025),Bookings,6239887.08,$6.24M
+Overview (Year 2025),Bookings YoY %,0.17408295260292062,+17.4%
+Overview (Year 2025),Quota,7145000.0,$7.14M
+Overview (Year 2025),Attainment,0.8733,87.3%
+Overview (Year 2024),Attainment,1.002,100.2%
+Overview (Year 2025),Win Rate,0.1552,15.5%
+Overview (Year 2025),Win Rate incl Stale,0.1446,14.5%
+Overview (Year 2025),Avg Won Deal,23025.4136,$23.0K
+Overview (Year 2025),Median Cycle Days,56.0,56
+Overview,Attention: Q1 2026: expected bookings vs quota,89.5% ($211.9K gap),Critical
+Overview,"Attention: Stale pipeline (open, close date passed)",$2.98M · 128 deals,Critical
+Overview,Attention: Demo → Proposal conversion (2025 deals),54.2% (-5.3 pts),Review
+Overview,Attention: Outbound share of new deals (2025),44.1%,Review
+Overview,Attention: Reps over-committing by more than 15%,3 reps,Review
+Pipeline (Created 2025),Deals Created,1919,"1,919"
+Pipeline (Created 2025),Win Rate Created to Won,0.13903061224489796,13.9%
+Pipeline (Created 2025),Demo to Proposal,0.542,54.2%
+Pipeline (Created 2025),Conversion from Prospecting,0.6722,67.2%
+Pipeline (Created 2025),Conversion from Discovery,0.6214,62.1%
+Pipeline (Created 2025),Conversion from Demo,0.542,54.2%
+Pipeline (Created 2025),Conversion from Proposal,0.738,73.8%
+Pipeline (Created 2025),Conversion from Negotiation,0.8321,83.2%
+Pipeline (Created 2025),Median Days in Prospecting,6.3,6.3
+Pipeline (Created 2025),Median Days in Discovery,9.2,9.2
+Pipeline (Created 2025),Median Days in Demo,10.9,10.9
+Pipeline (Created 2025),Median Days in Proposal,16.6,16.6
+Pipeline (Created 2025),Median Days in Negotiation,11.95,11.9
+Pipeline (Created 2025),Inbound: Share / Demo to Proposal / Win Rate,0.3669 / 0.6339 / 0.1765,36.7% / 63.4% / 17.6%
+Pipeline (Created 2025),Outbound: Share / Demo to Proposal / Win Rate,0.4409 / 0.4202 / 0.0879,44.1% / 42.0% / 8.8%
+Pipeline (Created 2025),Partner: Share / Demo to Proposal / Win Rate,0.1157 / 0.6471 / 0.2291,11.6% / 64.7% / 22.9%
+Pipeline (Created 2025),Event: Share / Demo to Proposal / Win Rate,0.0766 / 0.5254 / 0.1301,7.7% / 52.5% / 13.0%
+"Pipeline (discount visual, 2024-2025)",Win rate Enterprise 0-10%,1.0,100.0% (n=2)
+"Pipeline (discount visual, 2024-2025)",Win rate Enterprise 10-20%,0.6875,68.8% (n=32)
+"Pipeline (discount visual, 2024-2025)",Win rate Enterprise 20%+,0.8421,84.2% (n=19)
+"Pipeline (discount visual, 2024-2025)",Win rate Mid-Market 0-10%,0.85,85.0% (n=20)
+"Pipeline (discount visual, 2024-2025)",Win rate Mid-Market 10-20%,0.7821,78.2% (n=78)
+"Pipeline (discount visual, 2024-2025)",Win rate Mid-Market 20%+,0.6296,63.0% (n=27)
+"Pipeline (discount visual, 2024-2025)",Win rate SMB 0-10%,0.8095,81.0% (n=189)
+"Pipeline (discount visual, 2024-2025)",Win rate SMB 10-20%,0.7353,73.5% (n=170)
+"Pipeline (discount visual, 2024-2025)",Win rate SMB 20%+,0.5714,57.1% (n=35)
+Forecast (Segment All),Q1 2026 Quota,2019000.0,$2.02M
+Forecast (Segment All),Q1 2026 Pipeline,4809057.53,$4.81M
+Forecast (Segment All),Q1 2026 Coverage,2.3819,2.38x
+Forecast (Segment All),Q1 2026 CRM Weighted,1938377.19,$1.94M
+Forecast (Segment All),Q1 2026 Expected,1807118.3635,$1.81M
+Forecast (Segment All),Q1 2026 Expected %,0.8951,89.5%
+Forecast (Segment All),Stale Pipeline,2976190.86,$2.98M
+Forecast (Segment All),Stale Deals,128.0,128
+Forecast,Forecast Bias W1: Daniel Okafor,0.3888,+38.9%
+Forecast,Forecast Bias W1: Grace Liu,0.2832,+28.3%
+Forecast,Forecast Bias W1: Sofia Marin,0.1811,+18.1%
+Forecast,Forecast Bias W1: Hannah Brooks,0.1293,+12.9%
+Forecast,Forecast Bias W1: Ethan Walsh,0.0645,+6.5%
+Forecast,Forecast Bias W1: Priya Raman,0.0431,+4.3%
+Forecast,Forecast Bias W1: Maya Collins,0.01,+1.0%
+Forecast,Forecast Bias W1: Marco Rossi,-0.1264,-12.6%
+Forecast,Forecast Bias W1: Clara Jensen,-0.1557,-15.6%
+Forecast,Forecast Bias W1: James Porter,-0.1614,-16.1%
+Forecast,Forecast Bias W1: Omar Haddad,-0.1869,-18.7%
+Forecast,Forecast Bias W1: Lukas Weber,-0.1927,-19.3%
+Forecast,"Win rate, slips 0",0.7549,75.5% (408 deals)
+Forecast,"Win rate, slips 1",0.476,47.6% (208 deals)
+Forecast,"Win rate, slips 2 or more",0.1557,15.6% (167 deals)

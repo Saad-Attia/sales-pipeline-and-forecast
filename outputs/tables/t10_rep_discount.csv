@@ -1,0 +1,13 @@
+rep_id,deals,avg_discount,win_rate,segment,segment_avg_discount,discount_vs_segment_pts,rep_name
+0055g000006MQ3JWZn,101,0.0896,0.6832,SMB,0.1157,-2.6107,Maya Collins
+0055g000009agl8Q2m,10,0.1345,0.6,Mid-Market,0.1605,-2.6046,Clara Jensen
+0055g00000BciF8CY4,61,0.2304,0.4426,Mid-Market,0.1605,6.9887,Hannah Brooks
+0055g00000Cn0j1Lhc,65,0.1205,0.6615,Mid-Market,0.1605,-4.0084,James Porter
+0055g00000F9YXRMv9,115,0.1057,0.4348,SMB,0.1157,-1.0025,Sofia Marin
+0055g00000Hq72lF60,25,0.1638,0.6,Enterprise,0.1813,-1.7542,Grace Liu
+0055g00000RNcTDfpH,24,0.2194,0.5,Enterprise,0.1813,3.8037,Marco Rossi
+0055g00000Sp9BDFKI,121,0.0954,0.5372,SMB,0.1157,-2.0274,Lukas Weber
+0055g00000SwEaMZPj,30,0.1655,0.7667,Enterprise,0.1813,-1.5812,Ethan Walsh
+0055g00000ZNBFqExp,49,0.132,0.551,Mid-Market,0.1605,-2.8513,Omar Haddad
+0055g00000dsr24aEY,139,0.1881,0.4317,SMB,0.1157,7.2423,Daniel Okafor
+0055g00000iXhDYsvr,126,0.0853,0.5794,SMB,0.1157,-3.035,Priya Raman

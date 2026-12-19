@@ -1,0 +1,10 @@
+segment,discount_band,deals,win_rate
+Enterprise,0-10%,2,1.0
+Enterprise,10-20%,32,0.6875
+Enterprise,20%+,19,0.8421
+Mid-Market,0-10%,20,0.85
+Mid-Market,10-20%,78,0.7821
+Mid-Market,20%+,27,0.6296
+SMB,0-10%,189,0.8095
+SMB,10-20%,170,0.7353
+SMB,20%+,35,0.5714
