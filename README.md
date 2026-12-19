@@ -63,13 +63,13 @@ These are findings on simulated data. In a real engagement each would be checked
 Three Power BI pages (star schema, DAX measures, a stage funnel on a disconnected stage table, an expected-bookings measure using historical win rates, SVG status pills). 
 
 **1. Overview**: bookings, attainment, win rate (with stale deals), bookings vs quota by quarter, attainment by rep, management attention list.
-![Overview](docs/mockups/page1_overview.png)
+![Overview](docs/dashboard/1_overview.png.png)
 
 **2. Pipeline**: stage conversion vs 2024, median days in each stage, lead source quality, win rate by discount band.
-![Pipeline](docs/mockups/page2_pipeline.png)
+![Pipeline](docs/dashboard/2_pipeline.png.png)
 
 **3. Forecast**: Q1 2026 quota vs pipeline vs CRM-weighted vs expected, forecast bias by rep, win rate by number of slips.
-![Forecast](docs/mockups/page3_forecast.png)
+![Forecast](docs/dashboard/3_forecast.png.png)
 
 ## Google Sheets workbook
 
